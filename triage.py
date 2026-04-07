@@ -3,7 +3,7 @@ import requests
 import sys
 import os
 
-API_KEY = "SHA256:ZIFhqlwxmZgWAI8+Xvw41iSccKGBCmPRMBnHNEJheZk"
+API_KEY = "YOUR_API_KEY_HERE"
 
 def get_hash(filepath):
     sha256 = hashlib.sha256()
